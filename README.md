@@ -119,6 +119,9 @@ To re-check an image later against the same read:
 - [docs/HISTORY.md](docs/HISTORY.md) — every experimental image, with its old version label.
 - [docs/TPM_CHIP_FIRMWARE_UPDATE.md](docs/TPM_CHIP_FIRMWARE_UPDATE.md) — optional
   Infineon chip firmware update (ROCA), separate from the BIOS.
+- [research/secureboot_2023_offline_assessment.md](research/secureboot_2023_offline_assessment.md)
+  — Secure Boot 2023 key investigation, variable-store evidence, Windows KI_8
+  result, and the separate experimental SPI image; no board validation yet.
 
 ## Repository layout
 
